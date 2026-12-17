@@ -35,42 +35,84 @@
             <a href="https://openai.com/policies/terms-of-use/">Terms of Use</a>
         </p>
 
-        <button onclick="showLocation('Stafford Lake is located in Novato, California.')">
-            1. Stafford Lake
-        </button>
+        
+        <span id="location-buttons"></span>
 
-        <button onclick="showLocation('Bon Tempe Lake is a freshwater reservoir near Fairfax, California.')">
-            2. Bon Tempe Lake
-        </button>
-
-        <button onclick="showLocation('McNears Beach Pier is a saltwater fishing pier located along San Pablo Bay in San Rafael, California.')">
-            3. McNears Beach Pier
-        </button>
-
-        <button onclick="showLocation('Fort Baker Pier is a saltwater fishing pier located near the Golden Gate Bridge in Sausalito, California.')">
-            4. Fort Baker Pier
-        </button>
-
-        <button onclick="showLocation('Tomales Bay is a saltwater inlet located along the western coast of Marin County, California.')">
-            5. Tomales Bay
-        </button>
+        <button onclick="showLocation('')">Reset</button>
 
         <p id="fishing-info">
             Click a fishing location to learn more.
         </p>
-
+<p id="equipment-info"></p>
     </section>
 
 
     <script>
-        function showLocation(info) {
-            document.getElementById("fishing-info").textContent = info;
+
+    
+
+        let locations = [
+            "Stafford Lake",
+            "Bon Tempe Lake",
+            "McNears Beach Pier",
+            "Fort Baker Pier",
+            "Tomales Bay"
+        ];
+
+
+    
+
+        let descriptions = [
+            "Stafford Lake is located in Novato, California.",
+            "Bon Tempe Lake is a freshwater reservoir near Fairfax, California.",
+            "McNears Beach Pier is a saltwater fishing pier located along San Pablo Bay in San Rafael, California.",
+            "Fort Baker Pier is a saltwater fishing pier located near the Golden Gate Bridge in Sausalito, California.",
+            "Tomales Bay is a saltwater inlet located along the western coast of Marin County, California."
+        ];
+       
+
+        for (let i = 0; i < locations.length; i++) {
+
+            let button = document.createElement("button");
+
+            button.textContent = (i + 1) + ". " + locations[i];
+
+          button.onclick = function() {
+    showLocation(descriptions[i]);
+    recommendEquipment(i);
+};
+
+            document.getElementById("location-buttons").appendChild(button);
+
         }
+
+        function showLocation(info) {
+    if (info != "") {
+
+        document.getElementById("fishing-info").textContent = info;
+
+    } else {
+        document.getElementById("fishing-info").textContent =
+        "Click a fishing location to learn more.";
+
+        document.getElementById("equipment-info").textContent = "";
+    }
+}
+function recommendEquipment(i) {
+
+    if (i < 2) {
+        document.getElementById("equipment-info").textContent =
+        "Freshwater fishing: Bring a lightweight fishing rod, light fishing line and small lures.";
+    } else {
+        document.getElementById("equipment-info").textContent =
+        "Saltwater fishing: Bring a saltwater fishing rod, stronger fishing line and suitable bait.";
+    }
+
+}
     </script>
 
 
     <h2>Local Saltwater Fish</h2>
-
     <section class="cards">
 
         <div class="card fish-card">
