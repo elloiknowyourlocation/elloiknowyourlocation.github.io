@@ -1,0 +1,184 @@
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Fishing Map | The Marin Cast Guide</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>The Marin Cast Guide</h1>
+    <h3>A local guide to fishing in Marin County, California.</h3>
+
+    <nav class="navbar">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="equipment.html">Equipment</a></li>
+            <li><a href="map.html">Map</a></li>
+            <li><a href="map.html">Fish</a></li>
+        </ul>
+    </nav>
+
+
+    <section class="map-section">
+
+        <h2>Explore Marin County Fishing Spots</h2>
+
+        <img
+            src="https://github.com/elloiknowyourlocation/elloiknowyourlocation.github.io/blob/main/Marin%20County%20Fishing%20Map.png?raw=true"
+            alt="Map of five fishing locations in Marin County">
+
+        <p class="photo-credit">
+            Map generated using ChatGPT (OpenAI) |
+            <a href="https://openai.com/policies/terms-of-use/">Terms of Use</a>
+        </p>
+
+        <button onclick="showLocation('Stafford Lake is located in Novato, California.')">
+            1. Stafford Lake
+        </button>
+
+        <button onclick="showLocation('Bon Tempe Lake is a freshwater reservoir near Fairfax, California.')">
+            2. Bon Tempe Lake
+        </button>
+
+        <button onclick="showLocation('McNears Beach Pier is a saltwater fishing pier located along San Pablo Bay in San Rafael, California.')">
+            3. McNears Beach Pier
+        </button>
+
+        <button onclick="showLocation('Fort Baker Pier is a saltwater fishing pier located near the Golden Gate Bridge in Sausalito, California.')">
+            4. Fort Baker Pier
+        </button>
+
+        <button onclick="showLocation('Tomales Bay is a saltwater inlet located along the western coast of Marin County, California.')">
+            5. Tomales Bay
+        </button>
+
+        <p id="fishing-info">
+            Click a fishing location to learn more.
+        </p>
+
+    </section>
+
+
+    <script>
+        function showLocation(info) {
+            document.getElementById("fishing-info").textContent = info;
+        }
+    </script>
+
+
+    <h2>Local Saltwater Fish</h2>
+
+    <section class="cards">
+
+        <div class="card fish-card">
+
+            <h3>Striped Bass</h3>
+
+            <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Striped_bass_(Morone_saxatilis).png"
+                alt="Striped bass with dark horizontal stripes">
+
+            <p class="photo-credit">
+                Photo: Ryan Hagerty, USFWS |
+                <a href="https://commons.wikimedia.org/wiki/File:Striped_bass_(Morone_saxatilis).png">Source</a> |
+                Public Domain
+            </p>
+
+            <p class="description">
+                Striped bass are recognized by their silver
+                bodies and dark horizontal stripes. They are
+                commonly found in San Francisco Bay and can
+                be caught using bait or artificial lures.
+            </p>
+
+        </div>
+
+
+        <div class="card fish-card">
+
+            <h3>California Halibut</h3>
+
+            <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/3_Foot_California_halibut.jpg"
+                alt="California halibut with a flat body">
+
+            <p class="photo-credit">
+                Photo: Robert Hsiao |
+                <a href="https://commons.wikimedia.org/wiki/File:3_Foot_California_halibut.jpg">Source</a> |
+                Public Domain
+            </p>
+
+            <p class="description">
+                California halibut are flatfish that live
+                near sandy bottoms in bays and coastal
+                waters. They use camouflage to hide from
+                prey and are often caught using live bait.
+            </p>
+
+        </div>
+
+
+        <div class="card fish-card">
+
+            <h3>Chinook Salmon</h3>
+
+            <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Chinook_salmon.png"
+                alt="Chinook salmon, also known as king salmon">
+
+            <p class="photo-credit">
+                Photo: Michael Humling, USFWS |
+                <a href="https://commons.wikimedia.org/wiki/File:Chinook_salmon.png">Source</a> |
+                Public Domain
+            </p>
+
+            <p class="description">
+                Also known as king salmon, Chinook salmon
+                are the largest species of Pacific salmon.
+                They migrate through San Francisco Bay
+                and along the California coast. Fishing
+                for salmon is subject to seasonal regulations.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <p class="description" style="text-align: center;">
+        Fish species vary by location and season.
+        Always check local fishing regulations before
+        heading out.
+    </p>
+
+
+    <footer>
+
+        <h3>The Marin Cast Guide</h3>
+
+        <p>
+            <a href="index.html">Home</a> |
+            <a href="equipment.html">Equipment</a> |
+            <a href="map.html">Map</a> |
+            <a href="fish.html">Fish</a>
+        </p>
+
+        <p>
+            Always check local
+            <a href="https://wildlife.ca.gov/Fishing">
+                fishing regulations
+            </a>
+            before heading out.
+        </p>
+
+        <p class="footer-credit">
+            &copy; 2026 The Marin Cast Guide | Created by Eli
+        </p>
+
+    </footer>
+
+</body>
+</html>
